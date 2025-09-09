@@ -1,0 +1,51 @@
+/* body{
+    background-color: #75b1bd;
+    background-image: url("../images/logo.png");
+    background-repeat: no-repeat;
+    background-position: right top;
+    background-attachment: fixed;
+}
+
+
+a{
+    color: white;
+    text-decoration: none;
+}
+a:hover{
+    color: blue;
+}
+a:active{
+    color: red;
+}
+
+h2{
+    border: 1px solid blueviolet;
+    background-color: rgb(255, 7, 90);
+    padding: 50px 0px 50px 50px;
+    margin: 20px 20px 20px 20px;
+    
+}
+p{
+    margin-right: 90px;
+} */
+
+body
+{
+    background-color: rgb(148, 140, 156);
+}
+
+div.gallery{
+    margin: 2px;
+    border: 2.5px solid black;
+    width: 30%;
+    float: left;
+}
+
+div.gallery img{
+    width: 100%;
+}
+
+.gallery:hover{
+    border: 1px solid rgb(149, 136, 162);
+    background-color: rgb(182, 37, 37);
+}
